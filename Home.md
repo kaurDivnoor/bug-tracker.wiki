@@ -1,5 +1,5 @@
 Welcome to the bug-tracker wiki!
 <img width="975" height="332" alt="image" src="https://github.com/user-attachments/assets/a65353b0-b5e5-4c99-b797-de65e0fe2dd9" />
-<img width="975" height="332" alt="image" src="https://github.com/user-attachments/assets/ae871190-67eb-4430-b057-707cab928a2d" />
-<img width="975" height="332" alt="image" src="https://github.com/user-attachments/assets/0e0c8592-a8af-447c-a400-28eb58327139" />
-<img width="975" height="332" alt="image" src="https://github.com/user-attachments/assets/006a768f-2496-4ab7-a2a4-ffbf9291d067" />
+<img width="975" height="355" alt="image" src="https://github.com/user-attachments/assets/ce1df323-f483-4f6d-b509-b6428c975c1f" />
+<img width="975" height="342" alt="image" src="https://github.com/user-attachments/assets/ef2b6d30-db62-415a-bac7-324414b3d193" />
+<img width="975" height="353" alt="image" src="https://github.com/user-attachments/assets/074e225f-51bf-424f-9633-c0f341d414d6" />
